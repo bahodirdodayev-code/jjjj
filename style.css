@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.otasi{
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid black;
+    flex-direction: column;
+}
+
+.chap{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.tepa{
+    width: 1200px;
+    height: 100px;
+    background: darkviolet;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.orta{
+    display: flex;
+    justify-content: space-between;
+    align-items: start; 
+    flex-direction: column;
+    justify-content: space-between;
+}
+.chaptepa{
+    width: 595px;
+    height: 200px;
+    background: rgb(59, 239, 59);
+}
+.chappas{
+    width: 200px;
+    height: 200px;
+    background: orange;
+    flex-direction: column;
+}
+.ong{
+    display: flex;
+    justify-content: center;
+    
+
+}
+.ongtepa{
+    width: 200px;
+    height: 200px;
+    background: orange;
+    flex-direction: column;
+    align-items: self-start;
+}
+.ongpas{
+    width: 595px;
+    height: 200px;
+    background: purple;
+    align-items: center;
+    justify-content: center;
+}
+.pas{
+    width: 1200px;
+    height: 100px;
+    background: darkorchid;
+    justify-content: center;
+    align-items: center;
+
+}
